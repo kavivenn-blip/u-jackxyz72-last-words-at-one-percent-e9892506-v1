@@ -6,7 +6,7 @@ Writes exactly one line — the last words of a phone battery at 1% — to
 """
 import os
 
-ENTRY = "Your unsent text says 'on my way'. I've been 1% for ten minutes. You're still on the couch. Send it yourself."
+ENTRY = "Your unsent text says 'on my way'. I've been 1% for ten minutes. You're still on the couch. Send it yourself. The red bar is done waiting."
 
 def main():
     out_dir = "/output"
